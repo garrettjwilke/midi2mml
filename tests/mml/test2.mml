@@ -1,0 +1,91 @@
+#title v9evoh9zibxn
+#composer homeless
+#date 2026-01-17
+#platform mdsdrv
+
+@1 fm ; gentle piano
+; ALG  FB
+    3   7
+;  AR  DR  SR  RR  SL  TL  KS  ML  DT SSG
+   14   4   2   2   4  40   2   4   3   0 ; S1
+   18  13   2   3   1  41   2   2   3   0 ; S3
+   12   4   1   2   4  47   2   4   7   0 ; S2
+   18   7   6   3   6   6   2   2   3   0 ; S4
+
+@2 fm 6 3; ch4
+; AR  DR  SR  RR  SL  TL  KS  ML  DT SSG
+  15   6   2   8   18  21   2   2   5   0
+  4   18   0   8   18  6   1   1   4   0
+  18  14   0   8   28  23   0   2   3   0
+  15   3  10   5   28   0   1   2   7   0
+
+@3 fm 4 3 ; dirty bass
+; AR  DR  SR  RR  SL  TL  KS  ML  DT SSG
+  31   2   0   2   1  30   1   0   6   0
+  20   2   0   2   1  20   0   2   3   8
+  22   2   0   2   1  40   0   2   4   0
+  16   2   0   6   1   0   0   1   6  10
+
+@6 psg; closed hi-hat
+	13>0:4
+
+@8 psg
+	15>12:12
+
+; ---- pcm
+@20 pcm "hmls-drums/kick_03.wav" ; up to 8 kicks
+@21 pcm "hmls-drums/snare_03.wav" rate=15000; up to 8 snares
+*20 @20a; D20a ; kick
+*21 @21a; D20b ; snare
+
+ABCD @1 ; main chords
+E @3 ; bass
+F D20; drums
+G @8; psg melody
+J 'mode 1' @6; hats
+
+*554 @1
+*555 @2
+
+F L v12 a:6 r:18 b:6 r:6 a:7 r:29 b:5 r:19 |
+	a:5 r:19 b:6 r:6 a:6 r:30 b:5 r:19 |
+	a:5 r:67 b:5 r:19 |
+	a:4 r:20 b:5 r:7 a:5 r:31 b:5 r:19
+J L v12o9 a:3 r:9 a:3 r:9 a:3 r:9 a:3 r:9 a:2 r:10 a:3 r:9 a:2 r:10 a:3 r:9 |
+	a:2 r:10 a:2 r:10 a:1 r:11 a:2 r:10 a:2 r:10 a:3 r:9 a:2 r:10 a:2 r:10 |
+	a:2 r:10 a:2 r:10 a:3 r:9 a:2 r:10 a:2 r:10 a:2 r:10 a:2 r:10 a:2 r:10 |
+	a:1 r:11 a:2 r:10 a:1 r:11 a:2 r:10 a:2 r:10 a:2 r:10 a:2 r:10 a:2 r:10
+
+A t83
+A L r:3 v3o5 e:41 r:7 v8o4 b:8 r:1 v9 b:11 r:28 |
+	v3 b:8 r:1 v4 b:35 r:1 o5 e:41 r:19 |
+	v8o4 b:11 r:1 v3o5 e:10 r:5 v2 e:7 r:14 v7o4 b:11 r:4 v4o5 e:23 r:7 |
+	v3 e:8 r:1 v6o4 b:5 r:1 v7o5 e:11 r:1 v6 e:8 r:19 v11o4 b:8 r:1 b:5 r:1 v10 b:10 r:35 |
+	v8 b:8 r:1 v6 b:11 r:1 v8 b:8 r:1 v6o5 e:32 r:19 |
+	v3o4 b:11 r:1 v5 b:23 r:1 v6o5 e:47 r:13 |
+	o4 b:10 r:29 v4 b:8 r:46 |
+	o5 e:39 r:24 e:21 r:3
+B L r:12 v4o5 d:35 r:1 v3o4 g:10 r:8 v8 g:10 r:20 |
+	v10 f+:8 r:1 f+:8 r:1 f+:10 r:2 v9 f+:1 r:17 v7 f+:5 r:1 v3o5 d:35 r:22 |
+	o4 g:13 r:26 g:10 r:26 v6o5 d:2 r:1 v3o4 g:14 r:1 |
+	v4 f+:11 r:1 v3 g:11 r:1 f+:23 r:22 f+:17 r:16 |
+	v8 g:28 r:2 v4 g:5 r:1 v5o5 d:8 r:1 v3o4 g:14 r:1 v5o5 d:14 r:1 v3o4 f+:17 r:4 |
+	f+:2 r:1 v5o5 d:21 r:12 v2o4 f+:8 r:1 v5 f+:11 r:19 v3 g:8 r:13 |
+	v7 g:11 r:19 v5 f+:9 r:3 v2 g:5 r:1 v5 f+:7 r:5 v3 f+:8 r:1 v2o5 d:9 r:6 |
+	v4 d:33 r:27 v5o4 g:25 r:5
+C L v9o4 e:34 r:14 v7 e:35 r:22 |
+	v4 d:12 r:3 v5 e:11 r:1 d:17 r:1 v4 d:29 r:1 v2 e:11 r:1 |
+	v10 e:5 r:13 v11 e:17 r:1 e:11 r:55 |
+	v7 e:35 r:1 e:12 r:18 v4 e:59 r:1 |
+	v5 e:11 r:1 v8 e:11 r:7 v7 e:16 r:2 v8 e:5 r:43 |
+	v3 d:5 r:1 v2 e:5 r:1 v3 d:14 r:4 e:7 r:23 |
+	v6 e:53 r:1 v5 d:40 r:2 |
+	v7 e:58 r:17 d:20 r:1
+D L r:42 v7o3 b:17 r:1 v6 b:29 r:1 v7 b:25 r:23 |
+	v8 b:11 r:37 v7 b:11 r:1 |
+	v4 b:17 r:73 |
+	b:29 r:19 b:35 r:13 |
+	v6 b:53 r:1 v7 b:8 r:1 v5 b:26 r:49 |
+	v7 b:11 r:1 v6 b:70 r:14 |
+	v5 b:7 r:5 v3 b:17 r:67 |
+	b:11 r:43
