@@ -1,0 +1,80 @@
+#title v9evoh9zibxn
+#composer homeless
+#date 2026-01-17
+#platform mdsdrv
+
+@1 fm ; softkeys
+; ALG  FB
+    0   2
+;  AR  DR  SR  RR  SL  TL  KS  ML  DT SSG
+   31  20  14   1  15  35   2  11   3   2 ; S1
+   31   7   0   3  15  52   2   1   4   0 ; S3
+   14  21   6   5  15  61   1  13   7   5 ; S2
+   24   9   4  11   6   0   0   3   7   0 ; S4
+
+@2 fm ; piano
+; ALG  FB
+    3   7
+;  AR  DR  SR  RR  SL  TL  KS  ML  DT SSG
+   14   4   2   2   4  40   2   4   3   0 ; S1
+   18  13   2   3   1  41   2   2   3   0 ; S3
+   12   4   1   2   4  47   2   4   7   0 ; S2
+   18   7   6   3   6   6   2   2   3   0 ; S4
+
+
+@3 fm ; bass
+; ALG  FB
+    0   0
+;  AR  DR  SR  RR  SL  TL  KS  ML  DT SSG
+   31  22   2   0   5  15   0   1   4   3 ; S1
+   31  31   3   0   3  15   0   0   6   0 ; S3
+   15   9  20   6  12  37   0   2   7   0 ; S2
+   31  31   9   7   0   0   0   1   4   0 ; S4
+
+
+
+@6 psg; closed hi-hat
+	13>0:4
+
+@8 psg
+	15>12:12
+
+; ---- pcm
+@20 pcm "hmls-drums/kick_03.wav" rate=13000; up to 8 kicks
+@21 pcm "hmls-drums/snare_03.wav" rate=14000; up to 8 snares
+*20 @20a; D20a ; kick
+*21 @21a; D20b ; snare
+
+ABC @2 ; main chords
+D @2
+E @3
+F D20; drums
+G @8; psg melody
+J 'mode 1' @6; hats
+
+A t88
+A L v9o4 a+:63 r:21 f:78 r:30 |
+	d+:68 r:16 v10 f:103 r:5 |
+	v9 a+:68 r:16 f:77 r:1 |
+	v8 f:11 r:19 |
+	v9 d+:66 r:18 g:88 r:20
+B L v9o4 g:59 r:1 v7 d+:21 r:3 v8 d:69 r:3 |
+	v7 d:30 r:6 |
+	v9 d+:57 r:3 v7 d+:22 r:2 v8 d:101 r:7 |
+	v9 g:59 r:1 v7 d+:21 r:3 v8 d:71 r:1 |
+	v7 d:30 r:6 |
+	v9 d+:59 r:1 v7 d+:20 r:4 v10 d:104 r:4
+C L v9o4 d+:72 r:12 o3 a+:98 r:10 |
+	o4 c:74 r:1 v7 c:8 r:1 v9o3 a+:101 r:7 |
+	o4 d+:77 r:7 o3 a+:95 r:13 |
+	v10o4 c:77 r:7 o3 a+:96 r:12
+D L v9o4 d:71 r:1 v7o3 g:11 r:1 v9 a:89 r:1 |
+	v7 a:12 r:6 |
+	v10 g:83 r:1 f:101 r:7 |
+	v9o4 d:71 r:1 v7o3 g:11 r:1 v9 a:95 r:1 |
+	v7 a:11 r:1 |
+	v10 g:77 r:7 g:90 r:18
+E L v12o3 c:84 o2 g:95 r:13 |
+	o3 c:83 r:1 o2 g:105 r:3 |
+	o3 c:84 o2 g:102 r:6 |
+	o3 c:83 r:1 o2 g:99 r:9
