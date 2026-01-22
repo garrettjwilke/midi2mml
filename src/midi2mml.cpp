@@ -81,7 +81,10 @@ const char* midi_to_note(int midi_note) {
 }
 
 int midi_to_velocity(int velocity) {
-    return velocity / 8;
+    if (velocity == 0) return 0;
+    int min_vol = 5;
+    int scaled = min_vol + (velocity * (15 - min_vol)) / 100;
+    return min(15, scaled);
 }
 
 int vol2mdsdrv(int vol) {
